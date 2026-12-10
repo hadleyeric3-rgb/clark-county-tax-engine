@@ -1,0 +1,10 @@
+TOWER_ID,NAME,LAT,LON,HEIGHT_FT
+ASR-1266613,Speedway Blvd / I-15 N Structure,36.28167,-115.01533,50
+ASR-1265615,SW Valley / 89113 Structure,36.08964,-115.24392,85
+ASR-1029902,840 N Grier Dr Structure,36.07111,-115.14472,50
+LV-DOWNTOWN-01,Downtown Las Vegas Core Site,36.1699,-115.1398,180
+LV-STRIP-01,Las Vegas Blvd Corridor Site,36.1147,-115.1728,185
+LV-NORTH-02,North Las Vegas Cheyenne Site,36.2185,-115.1422,150
+LV-WEST-03,Summerlin / W Charleston Site,36.1588,-115.2845,140
+LV-EAST-04,East Las Vegas / Nellis Site,36.1210,-115.0560,165
+LV-SOUTH-05,Henderson / Warm Springs Site,36.0564,-115.0842,155

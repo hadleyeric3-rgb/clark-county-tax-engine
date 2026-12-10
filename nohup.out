@@ -1,0 +1,25 @@
+Couldn't find '/data/data/com.termux/files/home/.ollama/id_ed25519'. Generating new private key.
+Your new public key is: 
+
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIL7WU9+maCvR4f7a85Jp+OH07T7yvWz99xnpeFUm/l9m
+
+time=2026-11-19T15:12:49.641Z level=INFO source=routes.go:2474 msg="server config" env="map[CUDA_VISIBLE_DEVICES: GGML_VK_VISIBLE_DEVICES: GPU_DEVICE_ORDINAL: HIP_VISIBLE_DEVICES: HSA_OVERRIDE_GFX_VERSION: HTTPS_PROXY: HTTP_PROXY: LLAMA_ARG_FIT: LLAMA_ARG_FIT_TARGET: NO_PROXY: OLLAMA_CONTEXT_LENGTH:0 OLLAMA_CREATE_REMOTE:false OLLAMA_DEBUG:INFO OLLAMA_DEBUG_LOG_REQUESTS:false OLLAMA_EDITOR: OLLAMA_FLASH_ATTENTION:false OLLAMA_GO_TEMPLATE:true OLLAMA_GPU_OVERHEAD:0 OLLAMA_HOST:http://127.0.0.1:11434 OLLAMA_IGPU_ENABLE: OLLAMA_KEEP_ALIVE:5m0s OLLAMA_KV_CACHE_TYPE: OLLAMA_LLM_LIBRARY: OLLAMA_LOAD_TIMEOUT:5m0s OLLAMA_MAX_LOADED_MODELS:0 OLLAMA_MAX_QUEUE:512 OLLAMA_MAX_TRANSFER_STREAMS:4 OLLAMA_MODELS:/data/data/com.termux/files/home/.ollama/models OLLAMA_NOHISTORY:false OLLAMA_NOPRUNE:false OLLAMA_NO_CLOUD:false OLLAMA_NUM_PARALLEL:1 OLLAMA_ORIGINS:[http://localhost https://localhost http://localhost:* https://localhost:* http://127.0.0.1 https://127.0.0.1 http://127.0.0.1:* https://127.0.0.1:* http://0.0.0.0 https://0.0.0.0 http://0.0.0.0:* https://0.0.0.0:* app://* file://* tauri://* vscode-webview://* vscode-file://*] OLLAMA_REMOTES:[ollama.com] OLLAMA_SCHED_SPREAD:false OLLAMA_VULKAN:true ROCR_VISIBLE_DEVICES: http_proxy: https_proxy: no_proxy:]"
+time=2026-11-19T15:12:49.641Z level=INFO source=routes.go:2476 msg="Ollama cloud disabled: false"
+time=2026-11-19T15:12:49.643Z level=INFO source=images.go:1033 msg="total blobs: 0"
+time=2026-11-19T15:12:49.644Z level=INFO source=images.go:1042 msg="total unused blobs removed: 0"
+time=2026-11-19T15:12:49.646Z level=INFO source=routes.go:2536 msg="Listening on 127.0.0.1:11434 (version 0.40.16)"
+time=2026-11-19T15:12:49.652Z level=INFO source=runner.go:60 msg="discovering available GPUs..."
+time=2026-11-19T15:12:49.683Z level=WARN source=llama_server.go:135 msg="llama-server discovery: system_info line not found in output - CUDA architecture filtering will be disabled. If GPU inference fails, this may indicate an incompatible llama-server version." libDirs=[/data/data/com.termux/files/usr/lib/ollama] lines_captured=1
+time=2026-11-19T15:12:49.708Z level=INFO source=runner.go:522 msg="failure during llama-server GPU discovery" OLLAMA_LIBRARY_PATH=[/data/data/com.termux/files/usr/lib/ollama] extra_envs=map[] error="llama-server --list-devices failed: exit status 1" detail=""
+time=2026-11-19T15:12:49.710Z level=INFO source=types.go:50 msg="inference compute" id=cpu library=cpu compute="" name=cpu description=cpu libdirs=ollama driver="" pci_id="" type="" total="3.7 GiB" available="1.5 GiB"
+time=2026-11-19T15:12:49.710Z level=INFO source=routes.go:2586 msg="vram-based default context" total_vram="0 B" default_num_ctx=4096
+time=2026-11-19T15:12:50.295Z level=INFO source=model_recommendations.go:177 msg="model recommendations cache sleep scheduled" wait=4h34m29.023464697s consecutive_failures=0
+[GIN] 2026/11/19 - 15:13:00 | 200 | 420.923µs |       127.0.0.1 | HEAD     "/"
+time=2026-11-19T15:13:02.741Z level=INFO source=download.go:182 msg="downloading 183715c43589 in 10 100 MB part(s)"
+time=2026-11-19T15:28:31.339Z level=INFO source=download.go:418 msg="183715c43589 part 4 stalled; retrying. If this persists, press ctrl-c to exit, then 'ollama pull' to find a faster connection."
+time=2026-11-19T15:46:20.087Z level=INFO source=download.go:299 msg="183715c43589 part 8 attempt 0 failed: read tcp [2600:380:7446:cd75:d8a6:39a5:d6c1:e81b]:56552->[2606:4700:2ff9::1]:443: read: connection reset by peer, retrying in 1s"
+time=2026-11-19T15:55:31.860Z level=INFO source=download.go:418 msg="183715c43589 part 0 stalled; retrying. If this persists, press ctrl-c to exit, then 'ollama pull' to find a faster connection."
+time=2026-11-19T16:13:57.861Z level=INFO source=download.go:182 msg="downloading 66b9ea09bd5b in 1 68 B part(s)"
+time=2026-11-19T16:13:59.803Z level=INFO source=download.go:182 msg="downloading eb4402837c78 in 1 1.5 KB part(s)"
+time=2026-11-19T16:14:00.474Z level=INFO source=download.go:182 msg="downloading 832dd9e00a68 in 1 11 KB part(s)"
+[GIN] 2026/11/19 - 16:16:19 | 200 |   59m10s |       127.0.0.1 | POST     "/api/pull"
